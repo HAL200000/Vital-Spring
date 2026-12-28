@@ -1,0 +1,22 @@
+{
+  "target_articles": 500,
+  "stages": [5, 50, 200, 500],
+  "workers": 8,
+  "pmc_cloud_request_interval_seconds": 0.25,
+  "request_interval_seconds": 0.7,
+  "timeout_seconds": 40,
+  "paper_timeout_seconds": 900,
+  "retries": 3,
+  "max_file_mb": 250,
+  "min_free_disk_gb": 5,
+  "max_runtime_hours": 0,
+  "max_download_gb": 0,
+  "defer_attachment_downloads": true,
+  "paid_api_budget": 0,
+  "background_per_category": 3,
+  "exclude_reviews_preprints": true,
+  "allow_accepted_manuscripts_of_published_articles": true,
+  "min_image_long_side": 600,
+  "min_image_short_side": 250,
+  "version": "2026-12-01.1"
+}

@@ -1,0 +1,39 @@
+{
+  "adapter": {
+    "adapter_model.safetensors": "c2a1cd649090173605ae65060abe935b20675bd6951a57a591b198e3dec80a05",
+    "adapter_config.json": "318a4e760faa82b75fd7d97c13de50eb4d99e84c8d898eee339cc8dc382a5546"
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "presence_penalty": 1.5,
+    "frequency_penalty": 0.0,
+    "seed": 42,
+    "max_tokens": 4096
+  },
+  "engine": {
+    "dtype": "bfloat16",
+    "max_model_len": 16384,
+    "max_num_seqs": 4,
+    "gpu_memory_utilization": 0.6,
+    "limit_mm_per_prompt": {
+      "image": 1,
+      "video": 0
+    },
+    "seed": 42,
+    "generation_config": "auto",
+    "enforce_eager": true,
+    "max_lora_rank": 64,
+    "enable_lora": true,
+    "enable_prefix_caching": false,
+    "mm_processor_kwargs": {
+      "do_resize": false
+    }
+  },
+  "stop": [
+    151645,
+    151643
+  ]
+}

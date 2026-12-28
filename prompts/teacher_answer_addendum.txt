@@ -1,0 +1,6 @@
+本任务制作微调参考答案。使用teacher_answer_system.txt和随包few-shot，无需叠加student_system.txt。
+
+输出一个JSON对象：
+{"id":"本题ID","reference_answer":"Markdown答案","audit":{"study_evidence":[{"claim":"关键研究事实","visible_evidence":"实际图片区域或材料段落ID"}],"general_knowledge_ids":[],"issues":[],"revision_needed":false}}
+
+ audit仅记录可核查的依据与制作问题。知识ID使用随包已有记录，另行检索的来源记入知识记录后引用；无内容的数组留空。发现题目泄露全部答案、材料损坏或重要知识待核实时，在issues说明并将revision_needed设为true。

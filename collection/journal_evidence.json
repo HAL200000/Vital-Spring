@@ -1,0 +1,79 @@
+{
+  "jif_year": 2025,
+  "aliases": [
+    {"title": "Science (New York, N.Y.)", "journal": "Science", "source": "https://www.ncbi.nlm.nih.gov/nlmcatalog/0404511"}
+  ],
+  "families": [
+    {
+      "family": "Nature",
+      "source": "https://www.nature.com/nature-portfolio/about-journals",
+      "journals": ["Nature", "Nature Communications", "Communications Biology", "Communications Medicine", "npj Digital Medicine", "npj Breast Cancer", "Scientific Data", "Scientific Reports"]
+    },
+    {
+      "family": "Nature",
+      "source": "https://www.nature.com/nature-portfolio/about-journals/research-journals",
+      "journals": ["Nature Medicine", "Nature Genetics", "Nature Cancer", "Nature Aging", "Nature Biotechnology", "Nature Biomedical Engineering", "Nature Cell Biology", "Nature Cardiovascular Research", "Nature Immunology", "Nature Metabolism", "Nature Methods", "Nature Microbiology", "Nature Neuroscience", "Nature Human Behaviour"]
+    },
+    {
+      "family": "Science",
+      "source": "https://promo.aaas.org/joinus/discover-science/",
+      "journals": ["Science", "Science Advances", "Science Immunology", "Science Robotics", "Science Signaling", "Science Translational Medicine"]
+    },
+    {
+      "family": "Cell",
+      "source": "https://researcheracademy.elsevier.com/uploads/2020-05/Cell%20Press%20Researcher%20Resources%20Deborah%20Sweet%20Webinar.pdf",
+      "journals": ["Cell", "Cancer Cell", "Cell Metabolism", "Cell Systems", "Cell Reports", "Cell Stem Cell", "Cell Chemical Biology", "Cell Host & Microbe", "Molecular Cell", "Developmental Cell", "Immunity", "Neuron", "Current Biology", "Structure", "iScience"]
+    }
+  ],
+  "jif": [
+    {"journal": "Nature", "value": 56.1, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Communications", "value": 18.1, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Communications Biology", "value": 5.8, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Communications Medicine", "value": 7.4, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "npj Digital Medicine", "value": 18.0, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "npj Breast Cancer", "value": 8.4, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Scientific Data", "value": 7.2, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Scientific Reports", "value": 4.9, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Medicine", "value": 52.3, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Genetics", "value": 25.5, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Cancer", "value": 28.0, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Aging", "value": 25.0, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Biotechnology", "value": 44.5, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Biomedical Engineering", "value": 26.3, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Cell Biology", "value": 22.7, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Cardiovascular Research", "value": 12.6, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Immunology", "value": 26.5, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Metabolism", "value": 27.5, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Methods", "value": 28.2, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Microbiology", "value": 18.7, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Neuroscience", "value": 20.3, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Nature Human Behaviour", "value": 18.8, "source": "https://www.nature.com/nature-portfolio/about-journals/journal-metrics"},
+    {"journal": "Science", "value": 47.3, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=2"},
+    {"journal": "Science Advances", "value": 13.9, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13"},
+    {"journal": "Science Immunology", "value": 16.4, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10"},
+    {"journal": "Science Robotics", "value": 25.5, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=4"},
+    {"journal": "Science Signaling", "value": 7.0, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=47"},
+    {"journal": "Science Translational Medicine", "value": 15.6, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10"},
+    {"journal": "Cell", "value": 45.1, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=2"},
+    {"journal": "Cancer Cell", "value": 54.5, "source": "https://journalcitationreports.zendesk.com/hc/en-gb/articles/47808147130129-2026"},
+    {"journal": "Cell Metabolism", "value": 37.0, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=3"},
+    {"journal": "Cell Systems", "value": 7.5, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=41"},
+    {"journal": "Cell Reports", "value": 7.7, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=39"},
+    {"journal": "Cell Stem Cell", "value": 23.3, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5"},
+    {"journal": "Cell Chemical Biology", "value": 9.0, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=28"},
+    {"journal": "Cell Host & Microbe", "value": 23.2, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5"},
+    {"journal": "Molecular Cell", "value": 16.0, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10"},
+    {"journal": "Developmental Cell", "value": 9.2, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=27"},
+    {"journal": "Immunity", "value": 30.6, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=3"},
+    {"journal": "Neuron", "value": 16.9, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=9"},
+    {"journal": "Current Biology", "value": 7.7, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=39"},
+    {"journal": "Structure", "value": 4.6, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=99"},
+    {"journal": "iScience", "value": 4.5, "source": "https://niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=103"},
+    {"journal": "Genome Medicine", "value": 10.8, "source": "https://link.springer.com/journal/13073"},
+    {"journal": "Molecular Cancer", "value": 42.2, "source": "https://link.springer.com/journal/12943"},
+    {"journal": "The Lancet Oncology", "value": 33.7, "source": "https://info.thelancet.com/lanonc/request-access"},
+    {"journal": "The Lancet Diabetes & Endocrinology", "value": 36.3, "source": "https://info.thelancet.com/landia/request-access"},
+    {"journal": "The Lancet Child & Adolescent Health", "value": 13.4, "source": "https://info.thelancet.com/lanchi/request-access"},
+    {"journal": "The Lancet HIV", "value": 14.6, "source": "https://info.thelancet.com/lanhiv/request-access"}
+  ]
+}
